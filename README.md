@@ -2,6 +2,6 @@
 
 Недавно учавствовал в акцию доширака, и выйграл книгу Боланд про астрологию из выйграных 18 мусорных книг единственна она мне показалась существенной, и незнал чё с ними делать, и решил переписать её на Babylon.js в 3d такого ещё никто не делал до меня вообще.
 
-[Astrology 3D on Babylon.js! ( Version 0) | Babylon.js Playground](https://playground.babylonjs.com/#R2R3V7)
+[Astrology 3D on Babylon.js! ( Version 0) | Babylon.js Playground](https://playground.babylonjs.com/#R2R3V7#1)
 
 Может кто продолжить идею, и у кого-то появятся новые идея для развития этой идеи.
